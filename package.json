@@ -1,0 +1,17 @@
+{
+  "name": "right-drawer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "esbuild main.ts --bundle --platform=node --target=es2020 --external:obsidian --outfile=main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.27.2",
+    "obsidian": "^1.11.4"
+  }
+}

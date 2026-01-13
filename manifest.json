@@ -1,0 +1,10 @@
+{
+  "id": "from-base-to-split-view",
+  "name": "From Base to Split View",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Open linked notes from Bases (and embedded Bases) in a contextual split view. The split is isolated, appears only when relevant, and restores automatically when you return.",
+  "author": "Pierre Forques",
+  "authorUrl": "https://github.com/forques",
+  "isDesktopOnly": true
+}
